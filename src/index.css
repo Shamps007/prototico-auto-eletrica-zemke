@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-zemke-yellow: #FFD700;
+  --color-zemke-red: #FF0000;
+  --color-zemke-black: #000000;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer utilities {
+  @keyframes shimmer {
+    100% {
+      transform: translateX(100%);
+    }
+  }
+
+  .neo-brutal {
+    border: 3px solid var(--color-zemke-black);
+    box-shadow: 6px 6px 0px 0px var(--color-zemke-black);
+    transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  }
+  .neo-brutal:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 4px 4px 0px 0px var(--color-zemke-black);
+  }
+  .neo-brutal:active {
+    transform: translate(6px, 6px);
+    box-shadow: 0px 0px 0px 0px var(--color-zemke-black);
+  }
+  
+  .neo-brutal-static {
+    border: 3px solid var(--color-zemke-black);
+    box-shadow: 6px 6px 0px 0px var(--color-zemke-black);
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #f4f4f5;
+  color: var(--color-zemke-black);
+  overflow-x: hidden;
+}
